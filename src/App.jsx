@@ -39,12 +39,12 @@ export default function App() {
           <p className="hero-kicker">HELLO, I'M JAGADESH <span>✳</span></p>
           <motion.h1 initial="hidden" animate="visible" variants={fade}>I build digital<br/>experiences with <em>purpose.</em></motion.h1>
           <motion.p className="hero-description" initial="hidden" animate="visible" variants={fade} transition={{delay:.12}}>Java Full Stack Developer focused on building useful web applications with React and Spring Boot — while exploring AI and data-driven solutions.</motion.p>
-          <div className="hero-actions"><a className="button primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a><a className="button ghost" href="/portfolio/files/Jagadesh_Resume.pdf" target="_blank" rel="noreferrer"><Download size={16}/> View resume</a></div>
+          <div className="hero-actions"><a className="button primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a><a className="button ghost" href="https://raw.githubusercontent.com/Jagadesh5103/portfolio/react-portfolio-redesign/files/Jagadesh_Resume.pdf" target="_blank" rel="noreferrer"><Download size={16}/> View resume</a></div>
           <div className="hero-socials"><a href="https://github.com/Jagadesh5103" target="_blank" rel="noreferrer"><Github size={17}/> GitHub</a><a href="https://www.linkedin.com/in/jagadesh-a-05609728b/" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn</a><span><MapPin size={15}/> Tamil Nadu, India</span></div>
         </div>
         <motion.div className="hero-visual" initial={{opacity:0,scale:.92}} animate={{opacity:1,scale:1}} transition={{duration:.7}}>
           <div className="visual-grid"/><div className="orbit orbit-a"/><div className="orbit orbit-b"/>
-          <div className="portrait-frame"><img src="/portfolio/images/prof.jpg" alt="Jagadesh portrait"/><div className="portrait-overlay"/></div>
+          <div className="portrait-frame"><img src="https://raw.githubusercontent.com/Jagadesh5103/portfolio/react-portfolio-redesign/images/prof.jpg" alt="Jagadesh portrait"/><div className="portrait-overlay"/></div>
           <div className="floating-card card-code"><Code2 size={18}/><span>Full Stack<br/><b>Development</b></span></div>
           <div className="floating-card card-ai"><BrainCircuit size={18}/><span>Curious about<br/><b>AI & Data</b></span></div>
           <span className="hero-index">01 <i>—</i> 05</span>
